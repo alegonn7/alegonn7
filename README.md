@@ -1,6 +1,6 @@
 # Alejandro González
 
-Desarrollador fullstack y estudiante de Ingeniería en Sistemas de Información en la UTN. Vivo en La Plata, Argentina. En [Binary Goats](https://binarygoats.com.ar/) diseño, desarrollo, despliego y doy soporte a sistemas que usan comercios y prestadores de servicios. También hago consultoría freelance, corrijo problemas en sitios existentes y desarrollo webs a medida.
+Desarrollador fullstack y estudiante de Ingeniería en Sistemas de Información en la UTN. En [Binary Goats](https://binarygoats.com.ar/) diseño, desarrollo, despliego y doy soporte a sistemas que usan comercios y prestadores de servicios. También hago consultoría freelance, corrijo problemas en sitios existentes y desarrollo webs a medida.
 
 ## Proyectos
 
