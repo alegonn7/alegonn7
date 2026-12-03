@@ -15,4 +15,4 @@ Trabajo principalmente con **TypeScript, React, Next.js, Node.js y PostgreSQL**.
 
 Estoy abierto a oportunidades **Junior, Trainee y pasantías en tecnología**.
 
-[Portafolio de Binary Goats](https://binarygoats.com.ar/) · [LinkedIn](https://www.linkedin.com/in/alejandro-gonzalez222/)
+[Demos interactivas](https://alegonn7.github.io/) · [Portafolio de Binary Goats](https://binarygoats.com.ar/) · [LinkedIn](https://www.linkedin.com/in/alejandro-gonzalez222/)
