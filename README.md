@@ -13,6 +13,8 @@ Desarrollador fullstack y estudiante de Ingeniería en Sistemas de Información 
 
 Trabajo principalmente con **TypeScript, React, Next.js, Node.js y PostgreSQL**. Me interesan el desarrollo de aplicaciones, el soporte en producción y el diseño de APIs y bases de datos.
 
+[Muestra: reservas concurrentes en PostgreSQL](https://github.com/alegonn7/alegonn7.github.io/tree/main/samples/postgres-reservation). Prueba de integración con datos ficticios: dos solicitudes por el mismo turno, una reserva confirmada y un conflicto. Es un ejemplo independiente de TurnoMio.
+
 Estoy abierto a oportunidades **Junior, Trainee y pasantías en tecnología**.
 
-[Demos interactivas](https://alegonn7.github.io/) · [Portafolio de Binary Goats](https://binarygoats.com.ar/) · [LinkedIn](https://www.linkedin.com/in/alejandro-gonzalez222/)
+[Portafolio técnico](https://alegonn7.github.io/) · [Portafolio de Binary Goats](https://binarygoats.com.ar/) · [LinkedIn](https://www.linkedin.com/in/alejandro-gonzalez222/)
